@@ -25,4 +25,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/mateuszkukiela/idiotarr:latest
+          tags: ghcr.io/lukaszsokolnicki/idiotarr:latest
